@@ -12,7 +12,6 @@ Im Repository unter *Settings → Pages* „Deploy from a branch“, Branch `mai
 
 ## Dateien
 - `index.html`: Stufenwahl für Lernende
-- `Leitstelle_Argumentation_S1_Schueler.html` bis `…_S4_Schueler.html`: Schülerdateien je Stufe
-- `Leitstelle_Argumentation_Schule_Schueler.html`: Schulversion mit Stufenwahl
+- `Leitstelle_Argumentation_Schule_Schueler.html`: die Schülerdatei mit allen vier Stufen (S1 bis S4), die Stufe kommt über `?k=S1` bis `?k=S4` oder die Auswahl in der Datei
 
 Die Verbindung läuft über PeerJS (öffentlicher Vermittlungsdienst `0.peerjs.com`). Im Schulnetz ohne Internet nutzt die Lehrkraft stattdessen den Spielserver aus dem Lehrkraft-Paket. Hinweise zum Datenschutz stehen im Handbuch des Pakets: Lernende tragen am besten nur Kürzel statt Klarnamen ein.
